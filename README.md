@@ -2,7 +2,7 @@
   
   <!-- Cute Pastel Typing Banner -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=700&size=24&pause=1000&color=F472B6&center=true&vCenter=true&width=800&lines=hi+there%2C+i'm+aiza+anjum+%E2%9C%A8;cs+undergrad+%40+university+of+debrecen+%F0%9F%8E%93;ml+%26+software+engineering+researcher+%F0%9F%94%AC;building+smart+%26+software+%F0%9F%92%BB" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=700&size=24&pause=1000&color=F472B6&center=true&vCenter=true&width=800&lines=hi+there%2C+i'm+aiza+anjum+%E2%9C%A8;cs+undergrad+%40+university+of+debrecen+%F0%9F%8E%93;ml+%26+software+engineering+researcher+%F0%9F%94%AC;building+smart+software+%F0%9F%92%BB" alt="Typing SVG" />
   </a>
 
   <p>
